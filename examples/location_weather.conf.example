@@ -1,0 +1,12 @@
+# Weather waybar config — copy to ~/.config/location_weather.conf
+# and adjust WEATHER_URL for your locality.
+#
+# Both fields are optional but recommended.
+# - WEATHER_URL: the locale path after the base URL
+#   (weather.com/<lang-region>). Example for Springfield, IL, US →
+#   /us/illinois/springfield/today
+# - WEATHER_CITY: the city name used by the Bash/curl fallback (wttr.in). When
+#   unset, wttr.in falls back to the IP-derived location.
+
+WEATHER_URL=/us/illinois/springfield/today
+WEATHER_CITY=Springfield

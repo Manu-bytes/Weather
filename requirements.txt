@@ -1,0 +1,6 @@
+# Weather scraper dependencies (Python venv: ~/.local/share/.virtualenvs/weather)
+# Provision with:
+#   /usr/bin/python3 -m venv ~/.local/share/.virtualenvs/weather
+#   ~/.local/share/.virtualenvs/weather/bin/pip install -r requirements.txt
+#   ~/.local/share/.virtualenvs/weather/bin/playwright install chromium
+playwright==1.63.0
